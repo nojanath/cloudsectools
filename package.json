@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@fontsource/montserrat": "^5.1.0",
-    "astro": "^7.2.8"
+    "astro": "^7.4.7"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.1.3",
