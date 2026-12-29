@@ -120,6 +120,7 @@ jonrau1/SyntheticSun
 jordanpotti/AWSBucketDump
 joshlarsen/aws-recon
 KatTraxler/gcpdocs
+kuma0128/az2aws
 kurmiashish/S3Insights
 lateralblast/lunar
 lirlia/prel
